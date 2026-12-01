@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>경구중·고등학교 방문예약</title>
+<meta property="og:title" content="경구중·고등학교 방문예약">
+<meta property="og:description" content="학생 안전을 위해 외부인은 사전예약 후 방문해 주세요.">
+<script>
+  // ▼ 구글 앱스 스크립트 웹앱 주소(…/exec)를 따옴표 안에 붙여넣으세요
+  var APP_URL = '여기에_웹앱_주소';
+  if (APP_URL.indexOf('https://') === 0) location.replace(APP_URL);
+</script>
+<style>
+  body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#f4f7f3;display:flex;align-items:center;justify-content:center;min-height:100vh;text-align:center;color:#1d4d2b}
+  a{display:inline-block;margin-top:16px;background:#1e6b35;color:#fff;padding:14px 26px;border-radius:10px;text-decoration:none;font-weight:700}
+</style>
+</head>
+<body>
+  <div>
+    <img src="logo.png" alt="" style="height:90px"><br>
+    <b>방문예약 화면으로 이동합니다…</b><br>
+    <a id="go" href="#">바로 이동하기</a>
+  </div>
+  <script>document.getElementById('go').href = APP_URL;</script>
+</body>
+</html>
